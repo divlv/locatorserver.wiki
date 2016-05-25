@@ -1,0 +1,6 @@
+![MLS logo](http://location.services.mozilla.com/static/images/mls-logo.png)
+##Mozilla location services contribution.
+
+Geodata stumbling with the "**lmt.div.lv**" is powered by smartphone, operated by [LMT](http://www.lmt.lv) latvian cell provider.
+
+For more information, please, contact the contributor by email: **info** _at_ **div** _point_ **lv**.
